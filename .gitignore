@@ -1,0 +1,12 @@
+.env
+*.env
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.backup
+*.csv
+*.xlsx
+.idea/
+.vscode/
+
